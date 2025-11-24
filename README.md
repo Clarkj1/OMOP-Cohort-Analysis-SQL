@@ -2,6 +2,8 @@
 
 # Project 4: OMOP Cohort Characterization in SQL
 
+I created an OMOP Database on PostgreSQL and populated it with synthetic patient data from Synthea.
+
 Objective
 To simulate a real-world clinical research study by defining and characterizing a patient cohort using only advanced SQL. This project bypasses "point-and-click" tools to demonstrate mastery of database logic, advanced window functions, and clinical informatics by writing cohorting algorithms from scratch.
 
